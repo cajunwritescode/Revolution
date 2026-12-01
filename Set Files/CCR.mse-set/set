@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -10369,7 +10369,7 @@ card:
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
-	notes: 
+	notes: !update
 	uid: 53056049881729482848300453135300
 	linked_card_1: 
 	linked_card_2: 
@@ -10436,7 +10436,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2021-07-21 19:21:15
-	time_modified: 2024-06-15 17:38:48
+	time_modified: 2026-11-29 15:06:55
 	name: Glassblower’s Forge
 	casting_cost: 2
 	image: image214
@@ -10449,7 +10449,7 @@ card:
 	rule_text:
 		When <atom-cardname><nospellcheck>Glassblower’s Forge</nospellcheck></atom-cardname> enters, draw a card.
 		<sym-auto>1</sym-auto>, <sym-auto>T</sym-auto>, Sacrifice <atom-cardname><nospellcheck>Glassblower’s Forge</nospellcheck></atom-cardname> and another artifact or enchantment: Draw a card.
-	flavor_text: <i-flavor>Mostly simply dust the volcanic ash off their boots, unaware of the potential it holds.</i-flavor>
+	flavor_text: <i-flavor>Most simply dust the volcanic ash off their boots, unaware of the potential it holds.</i-flavor>
 	illustrator: Lauren Covarrubias
 	card_code_text: DrChillbrain
 	card_code_text_2: 
@@ -18136,7 +18136,7 @@ card:
 		Spheal 
 		!hasshiny
 		!token Seal Orb1>;
-		
+
 	uid: 84965961413617321461579311611741
 	linked_card_1: 
 	linked_card_2: 
@@ -19445,7 +19445,7 @@ card:
 	notes:
 		!rev 
 		?shiny
-		
+
 	uid: 00065051505966978968089210832669
 	linked_card_1: 
 	linked_card_2: 

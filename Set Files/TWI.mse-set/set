@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -1665,7 +1665,6 @@ card:
 		!tag Cerridwyn
 		!tag Gwyneira
 		TWI !promo Twiltrie Decree
-		
 	uid: 15705724758903522478570198264999
 	linked_card_1: 
 	linked_card_2: 
@@ -1775,7 +1774,6 @@ card:
 		Provcycle
 		TWI !promo Twiltrie Decree
 		!design Zangy
-		
 	uid: 46426811734676804437865047243820
 	linked_card_1: 
 	linked_card_2: 
@@ -15387,7 +15385,6 @@ card:
 	notes:
 		!tag Twiltrie
 		!tag Thistrel
-		
 	uid: 16922751567976970908903425538685
 	linked_card_1: 
 	linked_card_2: 
@@ -32550,7 +32547,7 @@ card:
 	notes:
 		!tag Twiltrie
 		!tag Thistrel
-		 buffed: Now lets you play any card.
+		!update nerfed: Was until your next turn ends.
 	uid: 31098283348839090033990374329966
 	linked_card_1: 
 	linked_card_2: 
@@ -32617,7 +32614,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-06-10 00:47:24
-	time_modified: 2026-10-31 16:44:00
+	time_modified: 2026-11-29 16:08:02
 	name: Fang of the Pale Thorn
 	casting_cost: R
 	image: image82.png
@@ -32636,7 +32633,7 @@ card:
 	rule_text:
 		<atom-cardname><nospellcheck>Fang of the Pale Thorn</nospellcheck></atom-cardname> can’t block.
 		Whenever <atom-cardname><nospellcheck>Fang of the Pale Thorn</nospellcheck></atom-cardname> attacks, exile the top card of your library.
-		When <atom-cardname><nospellcheck>Fang of the Pale Thorn</nospellcheck></atom-cardname> dies, you may play a exiled with it until the end of your next turn.
+		When <atom-cardname><nospellcheck>Fang of the Pale Thorn</nospellcheck></atom-cardname> dies, you may play a card exiled with it until the beginning of your next end step.
 	flavor_text: <i-flavor></i-flavor>
 	power: 2
 	toughness: 1

@@ -178745,7 +178745,7 @@
      "manaCost": "{1}{G}",
      "identifiers": {
       "scryfallId": 3895,
-      "multiverseId": 0
+      "multiverseId": 20261101
      },
      "name": "Menelaia, Beloved Lyrist_TRX",
      "number": "182",
@@ -178760,7 +178760,7 @@
      "supertypes": [
       "Legendary"
      ],
-     "text": "When Menelaia enters, put a +1/+1 counter on up to two target creatures.\n{1}, Remove a +1/+1 counter from another creature you control: That creature gain indestructible until end of turn. Tap it.",
+     "text": "When Menelaia enters, put a +1/+1 counter on up to two target creatures.\n{1}, Remove a +1/+1 counter from another creature you control: That creature gains indestructible until end of turn. Tap it.",
      "toughness": "1",
      "type": "Legendary Enchantment Creature — Demigod",
      "types": [
@@ -242901,7 +242901,7 @@
      "colors": [],
      "colorIdentity": [],
      "designer": "DrChillbrain",
-     "flavor": "Mostly simply dust the volcanic ash off their boots, unaware of the potential it holds.\n",
+     "flavor": "Most simply dust the volcanic ash off their boots, unaware of the potential it holds.\n",
      "frameType": "normal",
      "frameVersion": "2015",
      "id": "Glassblower's Forge_CCR",
@@ -242918,7 +242918,7 @@
      "manaCost": "{2}",
      "identifiers": {
       "scryfallId": 4967,
-      "multiverseId": 0
+      "multiverseId": 20261101
      },
      "name": "Glassblower's Forge",
      "number": "246",
@@ -295117,7 +295117,7 @@
      "manaCost": "{U}{B}",
      "identifiers": {
       "scryfallId": 6034,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Destructive Ambition",
      "number": "210",
@@ -296289,7 +296289,7 @@
      "manaCost": "{R}",
      "identifiers": {
       "scryfallId": 6058,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Fang of the Pale Thorn",
      "number": "144",
@@ -296302,7 +296302,7 @@
       "Faerie",
       "Assassin"
      ],
-     "text": "Fang of the Pale Thorn can't block.\nWhenever Fang of the Pale Thorn attacks, exile the top card of your library.\nWhen Fang of the Pale Thorn dies, you may play a exiled with it until the end of your next turn.",
+     "text": "Fang of the Pale Thorn can't block.\nWhenever Fang of the Pale Thorn attacks, exile the top card of your library.\nWhen Fang of the Pale Thorn dies, you may play a card exiled with it until the beginning of your next end step.",
      "toughness": "1",
      "type": "Creature — Faerie Assassin",
      "types": [
@@ -296972,7 +296972,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 6072,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Gilded Court",
      "number": "294",
@@ -297755,7 +297755,7 @@
      "manaCost": "{1}{B}{B}",
      "identifiers": {
       "scryfallId": 6088,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Guardian of Ashen Oaths",
      "number": "97",
@@ -299193,7 +299193,7 @@
      "manaCost": "{5}{U}{R}",
      "identifiers": {
       "scryfallId": 6116,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Mass Conjuration",
      "number": "238",
@@ -303151,7 +303151,7 @@
      "manaCost": "{U}{U}{R}{R}",
      "identifiers": {
       "scryfallId": 6197,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Snow on Petals",
      "number": "240",
@@ -320230,11 +320230,11 @@
      "manaCost": "{1}{R}",
      "identifiers": {
       "scryfallId": 6685,
-      "multiverseId": 0
+      "multiverseId": 20261101
      },
      "name": "Roseaun Firebrand",
      "number": "146",
-     "power": "3",
+     "power": "4",
      "rarity": "rare",
      "relatedCards": {
       "spellbook": []
@@ -320243,8 +320243,8 @@
       "Elf",
       "Shaman"
      ],
-     "text": "Wither, haste\nAt the beginning of your end step, put a -1/-1 counter on Roseaun Firebrand.\nWhen Roseaun Firebrand dies, create an X/X red Spirit creature token, where X is the number of counters on it.",
-     "toughness": "3",
+     "text": "Wither\nAt the beginning of your end step, put a -1/-1 counter on Roseaun Firebrand.\nWhen Roseaun Firebrand dies, create an X/X red Spirit creature token, where X is the number of counters on it.",
+     "toughness": "4",
      "type": "Creature — Elf Shaman",
      "types": [
       "Creature"
@@ -361482,7 +361482,7 @@
      "manaCost": "{14}",
      "identifiers": {
       "scryfallId": 7560,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Emrakul, the Sky Sundered",
      "number": "8",
@@ -362995,7 +362995,7 @@
      "manaCost": "{2}{G}{G}",
      "identifiers": {
       "scryfallId": 7591,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Gloamveil Trackers",
      "number": "189",
@@ -363105,7 +363105,7 @@
      "manaCost": "{X}{R}{G}{G}",
      "identifiers": {
       "scryfallId": 7593,
-      "multiverseId": 20260731
+      "multiverseId": 20261101
      },
      "name": "Grand Awakening",
      "number": "214",
@@ -364538,7 +364538,7 @@
      "manaCost": "{1}{W}",
      "identifiers": {
       "scryfallId": 7622,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Jetfoot Greaves",
      "number": "51",
@@ -365854,7 +365854,7 @@
      "manaCost": "{1}{U}{U}",
      "identifiers": {
       "scryfallId": 7647,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Malignant Manaphage",
      "number": "90",
@@ -369990,7 +369990,7 @@
      "manaCost": "{2}{W}{U}",
      "identifiers": {
       "scryfallId": 7732,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Subsume Reality",
      "number": "239",
@@ -370763,7 +370763,7 @@
      "manaCost": "{3}{C}",
      "identifiers": {
       "scryfallId": 7748,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Ulamog's Augur",
      "number": "33",
@@ -371836,7 +371836,7 @@
      "manaCost": "{4}{W}{U}",
      "identifiers": {
       "scryfallId": 7770,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Zaila, Her Will Be Done",
      "number": "242",
@@ -379470,7 +379470,7 @@
      "manaCost": "{2}{R}",
      "identifiers": {
       "scryfallId": 4218,
-      "multiverseId": 0
+      "multiverseId": 20261101
      },
      "name": "Rano's Slopeguard_REV",
      "number": "59",
@@ -381509,6 +381509,128 @@
      "uuid": "Vibrant Vengeance_REV"
     },
     {
+     "artist": "Dreamworkds",
+     "convertedManaCost": 1,
+     "faceConvertedManaCost": 1,
+     "manaValue": 1,
+     "faceManaValue": 1,
+     "colors": [
+      "R"
+     ],
+     "colorIdentity": [
+      "R",
+      "W"
+     ],
+     "designer": "CovetedPeacock",
+     "flavor": "",
+     "frameType": "dfc-normal-tallplaneswalker-renegade",
+     "frameVersion": "2015",
+     "id": "Vie, the First Hero//Vie, Fallen Hope_REV",
+     "imageName": "vie, the first hero_rev",
+     "layout": "transform",
+     "legalities": {
+      "revolution": "Legal",
+      "brawl": "Legal",
+      "eternal": "Legal",
+      "eternal-pauper": "Illegal",
+      "planechase": "Legal",
+      "archaeologist": "Legal"
+     },
+     "manaCost": "{R}",
+     "identifiers": {
+      "scryfallId": 7820,
+      "multiverseId": 0
+     },
+     "name": "Vie, the First Hero_REV // Vie, Fallen Hope_REV",
+     "faceName": "Vie, the First Hero_REV",
+     "names": [
+      "Vie, the First Hero_REV",
+      "Vie, Fallen Hope_REV"
+     ],
+     "side": "a",
+     "number": "121a",
+     "power": "2",
+     "rarity": "mythic",
+     "relatedCards": {
+      "spellbook": []
+     },
+     "subtypes": [
+      "Cat",
+      "Rebel"
+     ],
+     "supertypes": [
+      "Legendary"
+     ],
+     "text": "Muster — Whenever you cast a creature spell, put a loyalty counter on Vie.\n{1}{W}: Put a loyalty counter on Vie and transform her. Activate only as a sorcery.",
+     "toughness": "1",
+     "type": "Legendary Creature — Cat Rebel",
+     "types": [
+      "Creature"
+     ],
+     "uuid": "Vie, the First Hero//Vie, Fallen Hope_REV-0",
+     "otherFaceIds": [
+      "Vie, the First Hero//Vie, Fallen Hope_REV-1"
+     ]
+    },
+    {
+     "artist": "Dreamworks",
+     "colors": [
+      "R",
+      "W"
+     ],
+     "colorIdentity": [
+      "R",
+      "W"
+     ],
+     "designer": "CovetedPeacock",
+     "flavor": "",
+     "frameType": "dfc-normal-tallplaneswalker-renegade",
+     "frameVersion": "2015",
+     "id": "Vie, the First Hero//Vie, Fallen Hope_REV",
+     "imageName": "vie, fallen hope_rev",
+     "layout": "transform",
+     "legalities": {
+      "revolution": "Legal",
+      "brawl": "Legal",
+      "eternal": "Legal",
+      "eternal-pauper": "Illegal",
+      "planechase": "Legal",
+      "archaeologist": "Legal"
+     },
+     "manaCost": "",
+     "identifiers": {
+      "scryfallId": 7820,
+      "multiverseId": 0
+     },
+     "name": "Vie, the First Hero_REV // Vie, Fallen Hope_REV",
+     "faceName": "Vie, Fallen Hope_REV",
+     "names": [
+      "Vie, the First Hero_REV",
+      "Vie, Fallen Hope_REV"
+     ],
+     "side": "b",
+     "number": "121b",
+     "rarity": "mythic",
+     "relatedCards": {
+      "spellbook": []
+     },
+     "subtypes": [
+      "Vie"
+     ],
+     "supertypes": [
+      "Legendary"
+     ],
+     "text": "Muster — Whenever you cast a creature spell, put a loyalty counter on Vie.\n[0]: Exile target creature you own, then cast that card without paying its mana cost.\n[-2]: Vie deals 3 damage to any target.\n[-3]: Exile the top three cards of your library. You may play those cards until the end of your next turn.",
+     "type": "Legendary Planeswalker — Vie",
+     "types": [
+      "Planeswalker"
+     ],
+     "uuid": "Vie, the First Hero//Vie, Fallen Hope_REV-1",
+     "otherFaceIds": [
+      "Vie, the First Hero//Vie, Fallen Hope_REV-0"
+     ]
+    },
+    {
      "artist": "いよもん",
      "convertedManaCost": 6,
      "faceConvertedManaCost": 6,
@@ -381749,7 +381871,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 6324,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Windbeaten Stones_REV",
      "number": "98",
@@ -381947,7 +382069,7 @@
      "manaCost": "{4}{W}{U}",
      "identifiers": {
       "scryfallId": 7774,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Zaila, Her Will Be Done_REV",
      "number": "116",
@@ -381994,7 +382116,7 @@
      "manaCost": "{2}{C}",
      "identifiers": {
       "scryfallId": 7817,
-      "multiverseId": 20260931
+      "multiverseId": 20261101
      },
      "name": "Zaila's Arbiter_REV",
      "number": "119",
@@ -382002,7 +382124,7 @@
       "name": "Eerie Stillness",
       "manaCost": "{W}",
       "type": "Sorcery — Mythos",
-      "text": "Until your next turn, spells costs {1} more to cast. *(Cast this from your hand or a copy from the battlefield once.)*"
+      "text": "Until your next turn, spells cost {1} more to cast. *(Cast this from your hand or a copy from the battlefield once.)*"
      },
      "power": "3",
      "rarity": "mythic",
@@ -382013,7 +382135,7 @@
       "Eldrazi",
       "Angel"
      ],
-     "text": "Flash\nWhen you cast this spell, exile up to one target nonland permanent. For as long as it remains exiled, its owner may cast it by paying {2} rather than its mana cost.\n-----\nEerie Stillness {W}\nSorcery — Mythos\nUntil your next turn, spells costs {1} more to cast. *(Cast this from your hand or a copy from the battlefield once.)*",
+     "text": "Flash\nWhen you cast this spell, exile up to one target nonland permanent. For as long as it remains exiled, its owner may cast it by paying {2} rather than its mana cost.\n-----\nEerie Stillness {W}\nSorcery — Mythos\nUntil your next turn, spells cost {1} more to cast. *(Cast this from your hand or a copy from the battlefield once.)*",
      "toughness": "2",
      "type": "Creature — Eldrazi Angel",
      "types": [
@@ -382022,8 +382144,8 @@
      "uuid": "Zaila's Arbiter//Eerie Stillness_REV"
     }
    ],
-   "baseSetSize": 127,
-   "totalSetSize": 127,
+   "baseSetSize": 129,
+   "totalSetSize": 129,
    "cardsphereSetId": 0,
    "isFoilOnly": false,
    "isOnlineOnly": false,

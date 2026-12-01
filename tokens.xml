@@ -608,6 +608,8 @@ Umbra armor (If enchanted permanent would be destroyed, instead remove all damag
  <reverse-related>Shigane Manor Burns_REV</reverse-related>
  <reverse-related>Stargazing_REV</reverse-related>
  <reverse-related>The Weftheart_REV</reverse-related>
+ <reverse-related>Vie, the First Hero_REV</reverse-related>
+ <reverse-related>Vie, Fallen Hope_REV</reverse-related>
  <reverse-related>Warden of Tremors_REV</reverse-related>
  <reverse-related>Guru of Tumbling Stone (Toph, Blind Bender)_KUT</reverse-related>
  <reverse-related>Climb to the Peak_PRO_SVG</reverse-related>
@@ -7259,7 +7261,7 @@ As long as an opponent has one or fewer cards in hand, Emrakul has hexproof.</te
 				<pt>14/14</pt>
 			</prop>
 			<tablerow>2</tablerow>
-			<set num="284" muid="20260931" picURL="https://lackeybot.com/revolution/front/284/SGP" rarity="special">SGP</set>
+			<set num="284" muid="20261101" picURL="https://lackeybot.com/revolution/front/284/SGP" rarity="special">SGP</set>
 		</card>
 		<card>
 			<name>Essence Ripper_PRO_SGP</name>
