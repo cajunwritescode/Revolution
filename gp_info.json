@@ -450,5 +450,26 @@
     "name": "Goldport",
     "set": "SGP",
     "count": 1
+  },
+  "26_10": {
+    "year": 2026,
+    "month": 10,
+    "name": "Aureth Cross",
+    "set": "TWI",
+    "count": 2
+  },
+  "26_11": {
+    "year": 2026,
+    "month": 11,
+    "name": "Tokusane",
+    "set": "CCR",
+    "count": 3
+  },
+  "26_12": {
+    "year": 2026,
+    "month": 12,
+    "name": "Harnelle Wood",
+    "set": "DOV",
+    "count": 4
   }
 }

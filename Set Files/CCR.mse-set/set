@@ -10369,7 +10369,7 @@ card:
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
-	notes: !update
+	notes: 
 	uid: 53056049881729482848300453135300
 	linked_card_1: 
 	linked_card_2: 
